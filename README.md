@@ -2,7 +2,7 @@
 
 <img src="docs/images/banner-petvida.png" alt="PetVida — Sistema de Gestão de Clínica Veterinária" width="100%">
 
-# 🐾 PetVida
+# PetVida
 ### Sistema de Gestão de Clínica Veterinária
 
 **Projeto final de Programação Orientada a Objetos · Ciência da Computação · IFC — Campus Rio do Sul**
@@ -19,13 +19,13 @@
 
 ---
 
-## 📖 Sobre o projeto
+## Sobre o projeto
 
 O **PetVida** é uma aplicação desktop desenvolvida em **Java** para apoiar o gerenciamento de uma clínica veterinária. O sistema reúne, em uma interface única, cadastros, atendimentos, histórico clínico, vacinação, procedimentos, pagamentos e indicadores administrativos.
 
 O projeto foi desenvolvido como trabalho final da disciplina de **Programação Orientada a Objetos (POO)** do Bacharelado em Ciência da Computação do **Instituto Federal Catarinense (IFC) — Campus Rio do Sul**, sob orientação do professor **Rodrigo Curvêllo**.
 
-### 🎯 Objetivos
+### Objetivos
 
 - Centralizar as informações de tutores, animais e equipe da clínica.
 - Registrar consultas, procedimentos realizados e aplicações de vacinas.
@@ -35,21 +35,21 @@ O projeto foi desenvolvido como trabalho final da disciplina de **Programação 
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 | Módulo | O que é possível fazer |
 | :--- | :--- |
-| 🧑 **Tutores** | Cadastrar, consultar, editar e excluir tutores. |
-| 🐕 **Animais** | Gerenciar animais, responsáveis, espécies e raças. |
-| 🩺 **Consultas** | Registrar atendimentos, veterinários, diagnósticos, datas e valores. |
-| 💉 **Vacinas** | Cadastrar vacinas e acompanhar o histórico de aplicações. |
-| 🧪 **Procedimentos** | Consultar o catálogo e registrar procedimentos realizados. |
-| 💳 **Pagamentos** | Gerenciar pagamentos associados às consultas. |
-| 🏥 **Setores** | Organizar os setores da clínica. |
-| 👩‍⚕️ **Funcionários** | Gerenciar colaboradores, cargos, salários e setores. |
-| 📊 **Relatórios** | Analisar os dados e exportar resultados em formatos disponíveis no aplicativo. |
+| **Tutores** | Cadastrar, consultar, editar e excluir tutores. |
+| **Animais** | Gerenciar animais, responsáveis, espécies e raças. |
+| **Consultas** | Registrar atendimentos, veterinários, diagnósticos, datas e valores. |
+| **Vacinas** | Cadastrar vacinas e acompanhar o histórico de aplicações. |
+| **Procedimentos** | Consultar o catálogo e registrar procedimentos realizados. |
+| **Pagamentos** | Gerenciar pagamentos associados às consultas. |
+| **Setores** | Organizar os setores da clínica. |
+| **Funcionários** | Gerenciar colaboradores, cargos, salários e setores. |
+| **Relatórios** | Analisar os dados e exportar resultados em formatos disponíveis no aplicativo. |
 
-### 📈 Indicadores e relatórios
+### Indicadores e relatórios
 
 O sistema contempla análises como **faturamento mensal**, **consultas por veterinário**, **animais por espécie**, **animais mais atendidos**, **procedimentos mais realizados**, **formas de pagamento** e **históricos clínicos**.
 
@@ -59,7 +59,7 @@ Há suporte à geração de **gráficos** e à exportação de relatórios e dad
 
 ---
 
-## 🧱 Arquitetura
+## Arquitetura
 
 A aplicação foi organizada em camadas para separar os modelos de domínio, as regras de negócio, a persistência e a interface.
 
@@ -76,7 +76,7 @@ A aplicação foi organizada em camadas para separar os modelos de domínio, as 
 
 **Conceitos aplicados:** encapsulamento, herança, polimorfismo, associações, agregação, composição e operações CRUD.
 
-### 🔄 Fluxo simplificado
+### Fluxo simplificado
 
 ```text
 Usuário
@@ -99,7 +99,7 @@ Banco de dados MySQL
 
 ---
 
-## 🗄️ Banco de dados
+## Banco de dados
 
 O PetVida utiliza o esquema **`petvida`**, com **13 tabelas** relacionadas:
 
@@ -107,7 +107,7 @@ O PetVida utiliza o esquema **`petvida`**, com **13 tabelas** relacionadas:
 
 O arquivo [`database/petvida_backup.sql`](database/petvida_backup.sql) contém a estrutura SQL e os registros disponibilizados para demonstração.
 
-### 🧩 Diagrama Entidade-Relacionamento (DER)
+### Diagrama Entidade-Relacionamento (DER)
 
 <div align="center">
   <a href="docs/diagramas/PetVida_DER_PNG.png">
@@ -115,17 +115,17 @@ O arquivo [`database/petvida_backup.sql`](database/petvida_backup.sql) contém a
   </a>
 </div>
 
-📂 **Documentação editável:** [modelo do MySQL Workbench (.mwb)](docs/diagramas/PetVida_DER.mwb)
+**Documentação editável:** [modelo do MySQL Workbench (.mwb)](docs/diagramas/PetVida_DER.mwb)
 
-### 📐 Diagrama de classes UML
+### Diagrama de classes UML
 
 O diagrama reúne as principais entidades de domínio e seus relacionamentos, representando a modelagem orientada a objetos do sistema.
 
-📂 **Arquivo-fonte PlantUML:** [`PetVida_UML.puml`](docs/diagramas/PetVida_UML.puml)
+**Arquivo-fonte PlantUML:** [`PetVida_UML.puml`](docs/diagramas/PetVida_UML.puml)
 
 > O DER representa a estrutura relacional do MySQL; o UML representa a modelagem de classes do projeto Java. Eles têm propósitos diferentes e se complementam.
 
-### 🤝 Origem e evolução do banco de dados
+### Origem e evolução do banco de dados
 
 A **modelagem inicial e a base de dados populada** utilizadas como ponto de partida foram obtidas do projeto acadêmico **[Projeto Banco de Dados — Clínica Veterinária PetVida](https://github.com/SteicyEduarda/projeto-banco-de-dados-clinica-veterinaria)**, de **[Steicy Eduarda Vila Nova de Macedo](https://github.com/SteicyEduarda)**.
 
@@ -135,7 +135,7 @@ A partir dessa referência, o banco foi **adaptado e expandido para atender à a
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## Tecnologias utilizadas
 
 | Tecnologia | Finalidade |
 | :--- | :--- |
@@ -153,7 +153,7 @@ A partir dessa referência, o banco foi **adaptado e expandido para atender à a
 
 ---
 
-## 🚀 Como executar
+## Como executar
 
 ### Pré-requisitos
 
@@ -183,7 +183,7 @@ No **MySQL Workbench**:
 
 O script inclui a criação do banco `petvida` caso ele ainda não exista, além das tabelas e dos dados de demonstração.
 
-> ⚠️ **Atenção:** o backup contém comandos `DROP TABLE IF EXISTS` e inserções de dados. Faça a importação em uma instância ou esquema de teste, pois o procedimento pode substituir tabelas existentes. **Não importe sobre uma base de produção.**
+> **Atenção:** o backup contém comandos `DROP TABLE IF EXISTS` e inserções de dados. Faça a importação em uma instância ou esquema de teste, pois o procedimento pode substituir tabelas existentes. **Não importe sobre uma base de produção.**
 
 ### 3. Configurar o acesso ao banco
 
@@ -229,7 +229,7 @@ Este repositório é disponibilizado como **código-fonte acadêmico**. Não há
 
 ---
 
-## 📁 Estrutura do projeto
+## Estrutura do projeto
 
 ```text
 Sistema_de_Gestao_PetVida/
@@ -267,7 +267,7 @@ Sistema_de_Gestao_PetVida/
 
 ---
 
-## 👨‍💻 Autoria e referências
+## Autoria e referências
 
 ### Desenvolvimento da aplicação
 
@@ -286,15 +286,3 @@ Bacharelado em Ciência da Computação — **Instituto Federal Catarinense, Cam
 | **[Geovana Blasius](https://github.com/GeovanaBlasius)** | **Referência de apresentação e estrutura visual do README**, inspirada na documentação do projeto [Vida em Movimento — IHC](https://github.com/GeovanaBlasius/VidaEmMovimento-IHC). |
 
 A autoria da aplicação Java, das integrações entre camadas e da interface gráfica do **PetVida** é atribuída ao autor indicado acima. Os créditos identificam as referências externas de forma transparente.
-
----
-
-<div align="center">
-
-**🐾 PetVida — Tecnologia para organizar o cuidado veterinário**
-
-Desenvolvido como trabalho acadêmico da disciplina de **Programação Orientada a Objetos**
-
-**INSTITUTO FEDERAL CATARINENSE — CAMPUS RIO DO SUL**
-
-</div>
