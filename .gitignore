@@ -1,0 +1,38 @@
+# Maven
+/target/
+**/target/
+*.class
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.ipr
+*.iws
+/out/
+
+# IDEs adicionais
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema operacional e temporários
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*~
+
+# Credenciais locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Backups temporários
+*.mwb.bak
+*.sql.bak
