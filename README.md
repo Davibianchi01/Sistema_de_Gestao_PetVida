@@ -13,7 +13,7 @@
 ![Maven](https://img.shields.io/badge/Build-Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Projeto%20acad%C3%AAmico-11A88B?style=for-the-badge)
 
-**[Funcionalidades](#-funcionalidades) · [Arquitetura](#-arquitetura) · [Banco de dados](#-banco-de-dados) · [Como executar](#-como-executar) · [Créditos](#-créditos-e-referências)**
+**[Funcionalidades](#-funcionalidades) · [Arquitetura](#-arquitetura) · [Banco de dados](#-banco-de-dados) · [Como executar](#-como-executar)**
 
 </div>
 
