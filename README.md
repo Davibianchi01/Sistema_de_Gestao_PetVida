@@ -2,7 +2,7 @@
 
 <img src="docs/images/banner-petvida.png" alt="PetVida — Sistema de Gestão de Clínica Veterinária" width="100%">
 
-# PetVida
+#🐾PetVida
 ### Sistema de Gestão de Clínica Veterinária
 
 **Projeto final de Programação Orientada a Objetos · Ciência da Computação · IFC — Campus Rio do Sul**
@@ -19,13 +19,13 @@
 
 ---
 
-## Sobre o projeto
+##📖 Sobre o projeto
 
 O **PetVida** é uma aplicação desktop desenvolvida em **Java** para apoiar o gerenciamento de uma clínica veterinária. O sistema reúne, em uma interface única, cadastros, atendimentos, histórico clínico, vacinação, procedimentos, pagamentos e indicadores administrativos.
 
 O projeto foi desenvolvido como trabalho final da disciplina de **Programação Orientada a Objetos (POO)** do Bacharelado em Ciência da Computação do **Instituto Federal Catarinense (IFC) — Campus Rio do Sul**, sob orientação do professor **Rodrigo Curvêllo**.
 
-### Objetivos
+###🎯 Objetivos
 
 - Centralizar as informações de tutores, animais e equipe da clínica.
 - Registrar consultas, procedimentos realizados e aplicações de vacinas.
@@ -35,7 +35,7 @@ O projeto foi desenvolvido como trabalho final da disciplina de **Programação 
 
 ---
 
-## Funcionalidades
+##✨ Funcionalidades
 
 | Módulo | O que é possível fazer |
 | :--- | :--- |
@@ -49,7 +49,7 @@ O projeto foi desenvolvido como trabalho final da disciplina de **Programação 
 | **Funcionários** | Gerenciar colaboradores, cargos, salários e setores. |
 | **Relatórios** | Analisar os dados e exportar resultados em formatos disponíveis no aplicativo. |
 
-### Indicadores e relatórios
+###📈 Indicadores e relatórios
 
 O sistema contempla análises como **faturamento mensal**, **consultas por veterinário**, **animais por espécie**, **animais mais atendidos**, **procedimentos mais realizados**, **formas de pagamento** e **históricos clínicos**.
 
@@ -59,7 +59,7 @@ Há suporte à geração de **gráficos** e à exportação de relatórios e dad
 
 ---
 
-## Arquitetura
+##🧱 Arquitetura
 
 A aplicação foi organizada em camadas para separar os modelos de domínio, as regras de negócio, a persistência e a interface.
 
@@ -99,7 +99,7 @@ Banco de dados MySQL
 
 ---
 
-## Banco de dados
+##🗄️ Banco de dados
 
 O PetVida utiliza o esquema **`petvida`**, com **13 tabelas** relacionadas:
 
@@ -153,7 +153,7 @@ A partir dessa referência, o banco foi **adaptado e expandido para atender à a
 
 ---
 
-## Como executar
+##🚀 Como executar
 
 ### Pré-requisitos
 
@@ -229,7 +229,7 @@ Este repositório é disponibilizado como **código-fonte acadêmico**. Não há
 
 ---
 
-## Estrutura do projeto
+##📁 Estrutura do projeto
 
 ```text
 Sistema_de_Gestao_PetVida/
@@ -267,7 +267,7 @@ Sistema_de_Gestao_PetVida/
 
 ---
 
-## Autoria e referências
+##👨‍💻  Autoria
 
 ### Desenvolvimento da aplicação
 
@@ -277,12 +277,3 @@ Bacharelado em Ciência da Computação — **Instituto Federal Catarinense, Cam
 - GitHub: [@Davibianchi01](https://github.com/Davibianchi01)
 - Disciplina: **Programação Orientada a Objetos (POO)**
 - Professor: **Rodrigo Curvêllo**
-
-### Créditos e referências
-
-| Referência | Contribuição / inspiração |
-| :--- | :--- |
-| **[Steicy Eduarda Vila Nova de Macedo](https://github.com/SteicyEduarda)** | **Fonte da modelagem inicial e dos dados populados do banco de dados**, posteriormente adaptados e ampliados para este projeto Java. [Repositório original](https://github.com/SteicyEduarda/projeto-banco-de-dados-clinica-veterinaria). |
-| **[Geovana Blasius](https://github.com/GeovanaBlasius)** | **Referência de apresentação e estrutura visual do README**, inspirada na documentação do projeto [Vida em Movimento — IHC](https://github.com/GeovanaBlasius/VidaEmMovimento-IHC). |
-
-A autoria da aplicação Java, das integrações entre camadas e da interface gráfica do **PetVida** é atribuída ao autor indicado acima. Os créditos identificam as referências externas de forma transparente.
