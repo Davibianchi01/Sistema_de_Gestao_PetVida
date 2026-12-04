@@ -1,0 +1,140 @@
+// plugin usado: plantuml4ideia
+
+@startuml
+title PetVida - Sistema de Gestão de Clínica Veterinária
+
+' ===== PESSOAS =====
+
+class Pessoa {
+  - cpf: String
+  - nome: String
+  - telefone: String
+  - endereco: String
+}
+
+class Tutor {
+  - dataCadastro: LocalDate
+  - animais: List<Animal>
+  + listarAnimais(): List<Animal>
+}
+
+class Funcionario {
+  - codigo: int
+  - salario: BigDecimal
+  + ehVeterinario(): boolean
+}
+
+class Cargo {
+  - codigo: int
+  - nome: String
+  - descricao: String
+}
+
+class Setor {
+  - codigo: int
+  - nome: String
+  + listarFuncionarios(): List<Funcionario>
+}
+
+' ===== ANIMAIS E CONSULTAS =====
+
+class Animal {
+  - codigo: int
+  - nome: String
+  - sexo: String
+  - dataNascimento: LocalDate
+  - peso: BigDecimal
+  + atualizarPeso(peso: BigDecimal): void
+}
+
+class Especie {
+  - codigo: int
+  - nome: String
+}
+
+class Raca {
+  - codigo: int
+  - nome: String
+}
+
+class Consulta {
+  - codigo: int
+  - dataConsulta: LocalDate
+  - horario: LocalTime
+  - diagnostico: String
+  - valor: BigDecimal
+  + registrarDiagnostico(texto: String): void
+  + calcularValorTotal(): BigDecimal
+}
+
+' ===== VACINAS =====
+
+class Vacina {
+  - codigo: int
+  - nome: String
+  - fabricante: String
+  - valor: BigDecimal
+}
+
+class AplicacaoVacina {
+  - dataAplicacao: LocalDate
+  + identificarAplicacao(): String
+}
+
+' ===== PROCEDIMENTOS =====
+
+class Procedimento {
+  - codigo: int
+  - nome: String
+  - descricao: String
+  - valorPadrao: BigDecimal
+}
+
+class ProcedimentoRealizado {
+  - codigo: int
+  - quantidade: int
+  - valorUnitario: BigDecimal
+  - observacao: String
+  + calcularSubtotal(): BigDecimal
+}
+
+' ===== FINANCEIRO =====
+
+class Pagamento {
+  - codigo: int
+  - dataPagamento: LocalDate
+  - valor: BigDecimal
+  - formaPagamento: String
+  + identificarPagamento(): String
+}
+
+' ===== RELACIONAMENTOS =====
+
+' Herança - Uma classe herda os atributos e métodos de outra
+Pessoa <|-- Tutor
+Pessoa <|-- Funcionario
+
+' Agregação - Objetos podem existir independentemente
+Setor "1" o-- "0..*" Funcionario
+
+' Associação - Liga objetos de classes diferentes
+Cargo "1" -- "0..*" Funcionario
+
+Tutor "1" -- "0..*" Animal
+
+Especie "1" -- "0..*" Raca
+Especie "1" -- "0..*" Animal
+Raca "1" -- "0..*" Animal
+
+Animal "1" -- "0..*" Consulta
+Funcionario "1" -- "0..*" Consulta
+
+Vacina "1" -- "0..*" AplicacaoVacina
+Procedimento "1" -- "0..*" ProcedimentoRealizado
+Consulta "1" -- "0..1" Pagamento
+
+' Composição - Partes pertencem ao objeto principal
+Animal "1" *-- "0..*" AplicacaoVacina
+Consulta "1" *-- "0..*" ProcedimentoRealizado
+
+@enduml
